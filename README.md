@@ -10,13 +10,13 @@ This project provides a collection of wallpapers, icons, mouse cursors, GTK them
 
 Download the latest package from the [GitHub Releases](https://github.com/funos-linux/funos-mint/releases) page.
 
-**[Download the latest `funos-mint.zip`](https://github.com/funos-linux/funos-mint/releases/latest/download/funos-mint.zip)**
+**[Download the latest `funos-mint.tar.xz`](https://github.com/funos-linux/funos-mint/releases/latest/download/funos-mint.tar.xz)**
 
-The ZIP archive is distributed as a GitHub Release asset rather than being committed to this repository.
+The archive is distributed as a GitHub Release asset rather than being committed to this repository.
 
 ## What's included
 
-The `funos-mint.zip` archive contains three main directories:
+The `funos-mint.tar.xz` archive contains three main directories:
 
 - **`artwork/`** – Linux Mint-inspired wallpapers, Mint-Y icons, mouse cursor themes, the Mint-Y-Aqua GTK theme, and window decoration images.
 - **`config/`** – Customized configuration files for JWM, GTK, Dunst, LibFM, LXTerminal, Nitrogen, mouse cursors, and the LightDM GTK+ Greeter.
@@ -28,7 +28,7 @@ The package includes a customized JWM configuration that uses `~/.config/jwm/jwm
 
 - A FunOS installation using JWM.
 - An internet connection to download the package and install Dunst.
-- The `unzip` utility to extract the archive.
+- The `tar` utility to extract the archive.
 - Administrator privileges for installing system-wide artwork and the LightDM greeter configuration.
 
 Dunst is available from the Ubuntu repositories and must be installed separately:
@@ -40,12 +40,14 @@ sudo apt install dunst
 
 ## Installation
 
-1. Download `funos-mint.zip` from the [latest release](https://github.com/funos-linux/funos-mint/releases/latest).
+1. Download `funos-mint.tar.xz` from the [latest release](https://github.com/funos-linux/funos-mint/releases/latest).
 2. Extract the archive into your Downloads directory:
 
    ```bash
-   unzip ~/Downloads/funos-mint.zip -d ~/Downloads
+   tar -xJf ~/Downloads/funos-mint.tar.xz -C ~/Downloads
    ```
+
+   The archive extracts the `funos-mint/` directory into `~/Downloads/`.
 
 3. Back up the existing configuration files before replacing them.
 4. Follow the manual installation instructions in the [FunOS tutorial: How to Make FunOS Look Like Linux Mint](https://funos.org/make-funos-look-like-linux-mint/).
@@ -62,13 +64,13 @@ Keep your backups until you have confirmed that the original desktop has been re
 
 Each release should include:
 
-- `funos-mint.zip` – the customization package.
-- `SHA256SUMS` – the SHA-256 checksum for the ZIP archive.
+- `funos-mint.tar.xz` – the customization package.
+- `SHA256SUMS` – the SHA-256 checksum for the archive.
 
 To generate the checksum before publishing a release, run:
 
 ```bash
-sha256sum funos-mint.zip > SHA256SUMS
+sha256sum funos-mint.tar.xz > SHA256SUMS
 ```
 
 After downloading both files into the same directory, verify the archive with:
